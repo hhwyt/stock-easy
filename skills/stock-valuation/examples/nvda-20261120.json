@@ -1,0 +1,41 @@
+{
+ "ticker": "NVDA",
+ "name": "NVIDIA CORP",
+ "as_of": "2026-11-20",
+ "inputs": {
+  "price": 125.53,
+  "shares": 24285000000.0,
+  "discount_rate": 0.05,
+  "net_cash": 38200000000.0,
+  "haircut": {
+   "pct": 0.2,
+   "reason": "假设中国收入归零"
+  },
+  "cash_lens": {
+   "cfo": 158860000000.0,
+   "capex": 10130000000.0,
+   "sbc": 9050000000.0
+  },
+  "profit_lens": {
+   "net_income": 226280000000.0,
+   "one_off_adjustment": -23100000000.0
+  },
+  "run_rate_lens": {
+   "net_income": 293000000000.0,
+   "note": "Q4 指引 1,300 亿 × Q3 净利率 56%"
+  },
+  "normal_lens": {
+   "revenue": 361770000000.0,
+   "net_margin_low": 0.5,
+   "net_margin_high": 0.56,
+   "cash_conversion": 0.9
+  },
+  "notes": [
+   "SEC XBRL 只到 Q2 FY27（2026-07-26），TTM 用 Q3 FY27 8-K 新闻稿手工补：+Q3 FY27 −Q3 FY26",
+   "股权激励 TTM 是估算（Q2 TTM × 1.25）",
+   "扣非：净利润比营业利润×85% 多出约 231 亿投资收益，扣掉",
+   "现金转化率：5 年历史 75% 被高速增长压低，取 90%",
+   "净现金用 Q2 末 SEC 数字"
+  ]
+ }
+}
