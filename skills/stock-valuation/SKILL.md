@@ -23,7 +23,7 @@ description: 给一家美股上市公司做「三口径毛估估」：现金口�
 研究目录：环境变量 `STOCK_EASY_HOME`，默认 `~/stock-research`。
 
 ```bash
-python3 -I ~/.claude/skills/stock-valuation/scripts/fetch_inputs.py <TICKER> "$STOCK_EASY_HOME/<ticker小写>/valuation-inputs-<YYYYMMDD>.json" [--price 收盘价]
+python3 -I ~/.claude/skills/stock-valuation/scripts/fetch_inputs.py <TICKER> "$STOCK_EASY_HOME/research/<ticker小写>/valuation-inputs-<YYYYMMDD>.json" [--price 收盘价]
 ```
 
 输出 JSON 里有三部分：
@@ -65,6 +65,6 @@ python3 -I ~/.claude/skills/stock-valuation/scripts/three_lens.py <inputs.json>
   - 有没有正在进行的会计调查或审计问题。会计数字不可信时，以现金口径为准。
 
 ## 5. 交付
-- 把表、解读和 `notes` 存到 `$STOCK_EASY_HOME/<ticker小写>/valuation-<YYYYMMDD>.md`，inputs JSON 放在同一个目录。下次改个数字直接重跑。
+- 把表、解读和 `notes` 存到 `$STOCK_EASY_HOME/research/<ticker小写>/valuation-<YYYYMMDD>.md`，inputs JSON 放在同一个目录。下次改个数字直接重跑。
 - 回复用户的顺序：一句结论、表、解读、来源链接、免责声明。
 - 估值只是一部分。生意好不好、看不看得懂、管理层怎样，交给 duan-yongping、buffett、li-lu、munger、stock-evaluation 判断。
