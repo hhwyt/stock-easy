@@ -8,7 +8,7 @@
 |---|---|---|
 | **stock-valuation** 三口径估值 | 「给英伟达估个值」 | 用现金、利润、正常年三种口径各算一次每年能拿回多少钱，和国债收益率比，列成一张表 |
 | **duan-yongping** 段永平 | 「用段永平的方法看看苹果」 | 不懂不做、商业模式、企业文化、毛估估未来现金流、机会成本、什么时候卖 |
-| **buffett** 巴菲特 | 「用巴菲特的方法看看可口可乐」 | 护城河、所有者盈余、管理层和资本配置、安全边际 |
+| **buffett-lens** 巴菲特（独立项目） | 「用巴菲特 skill 评估可口可乐」 | 已移到独立项目 [buffett-lens](https://github.com/hhwyt/buffett-lens)：护城河、所有者盈余、管理层、安全边际，每次分析出一个可交互页面 |
 | **li-lu** 李录 | 「用李录的方法看看比亚迪」 | 六条原则、像调查记者一样研究、本金永久损失的路径 |
 | **munger** 芒格 | 「反过来想一下这笔投资」 | 先想怎么会失败，再看基础概率、激励、二阶效应、心理偏误 |
 | **stock-evaluation** 四框架评估 | 「评估一下 Costco」 | 一张事实表 + 三口径估值 + 四个框架逐个过，出一份完整报告 |
@@ -40,14 +40,16 @@
 把下面这段话整段复制发给你的 AI（Claude Code、Codex，或者接了 DeepSeek 的 Codex 都行），它会自己装好：
 
 ```text
-帮我安装 stock-easy 这套 skill（段永平、巴菲特、李录、芒格的投资框架和三口径估值）：https://github.com/hhwyt/stock-easy
+帮我安装 stock-easy 这套 skill（段永平、李录、芒格的投资框架、三口径估值和四框架评估）：https://github.com/hhwyt/stock-easy
 
 1. 检查电脑上有没有 Python 3.8 以上，没有先帮我装上。
 2. 把仓库下载到一个临时文件夹：git clone --depth 1 https://github.com/hhwyt/stock-easy.git 。没有 git 就下载 https://github.com/hhwyt/stock-easy/archive/refs/heads/main.zip 解压。
-3. 把仓库 skills 文件夹里的六个文件夹复制到 ~/.claude/skills/ 和 ~/.agents/skills/ 下面；~/.codex/skills 存在的话也复制一份。已经有同名文件夹的，先问我要不要覆盖。
+3. 把仓库 skills 文件夹里的五个文件夹复制到 ~/.claude/skills/ 和 ~/.agents/skills/ 下面；~/.codex/skills 存在的话也复制一份。已经有同名文件夹的，先问我要不要覆盖。
 4. 运行 python3 ~/.claude/skills/stock-valuation/scripts/three_lens.py ~/.claude/skills/stock-valuation/examples/nvda-20261120.json（Windows 用 python），能打印出一张估值表就说明装好了，然后删掉临时文件夹。
-5. 告诉我装好了，提醒我重开一次 Claude Code 或 Codex，并用一句话说明六个 skill 各怎么用。
+5. 告诉我装好了，提醒我重开一次 Claude Code 或 Codex，并用一句话说明五个 skill 各怎么用。
 ```
+
+巴菲特框架在独立项目 [buffett-lens](https://github.com/hhwyt/buffett-lens)，需要的话按它的 README 单独安装。
 
 ## 价格从哪来
 
@@ -83,4 +85,6 @@ Windows 上把 `python3` 换成 `python`。研究笔记默认存在 `~/stock-res
 
 ## 卸载
 
-删掉 `~/.claude/skills/`、`~/.agents/skills/`、`~/.codex/skills/` 下面的 stock-valuation、duan-yongping、buffett、li-lu、munger、stock-evaluation 六个文件夹。
+删掉 `~/.claude/skills/`、`~/.agents/skills/`、`~/.codex/skills/` 下面的 stock-valuation、duan-yongping、li-lu、munger、stock-evaluation 五个文件夹。
+
+buffett-lens 是独立项目，按它的 README 卸载。

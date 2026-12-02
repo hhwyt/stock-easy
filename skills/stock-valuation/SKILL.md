@@ -1,6 +1,6 @@
 ---
 name: stock-valuation
-description: 给一家美股上市公司做「三口径毛估估」：现金口径（TTM 经营现金流 − 资本开支 − 股权激励）、利润口径（TTM 扣非净利润）、正常年口径（正常年收入 × 正常净利率 × 现金转化率），必要时加「最新季度年化」。按机会成本（默认 5%，约等于美国 10 年期国债）算出年化收益率、回本年数、每股价值、现价隐含增长，列成一张表。价格从本机 IB Gateway 取或由用户提供，财务从 SEC XBRL 取。用户说「估值 / 估一下 X 值多少 / 按现金和利润估一把 / 毛估估 / 三口径 / /stock-valuation」时使用；duan-yongping、buffett、stock-evaluation 里需要估值的那一步也用这个。
+description: 给一家美股上市公司做「三口径毛估估」：现金口径（TTM 经营现金流 − 资本开支 − 股权激励）、利润口径（TTM 扣非净利润）、正常年口径（正常年收入 × 正常净利率 × 现金转化率），必要时加「最新季度年化」。按机会成本（默认 5%，约等于美国 10 年期国债）算出年化收益率、回本年数、每股价值、现价隐含增长，列成一张表。价格从本机 IB Gateway 取或由用户提供，财务从 SEC XBRL 取。用户说「估值 / 估一下 X 值多少 / 按现金和利润估一把 / 毛估估 / 三口径 / /stock-valuation」时使用；duan-yongping、buffett-lens (separate repo: https://github.com/hhwyt/buffett-lens; if not installed, skip the Buffett framework and say so)、stock-evaluation 里需要估值的那一步也用这个。
 ---
 
 # 三口径估值
@@ -67,4 +67,4 @@ python3 -I ~/.claude/skills/stock-valuation/scripts/three_lens.py <inputs.json>
 ## 5. 交付
 - 把表、解读和 `notes` 存到 `$STOCK_EASY_HOME/research/<ticker小写>/valuation-<YYYYMMDD>.md`，inputs JSON 放在同一个目录。下次改个数字直接重跑。
 - 回复用户的顺序：一句结论、表、解读、来源链接、免责声明。
-- 估值只是一部分。生意好不好、看不看得懂、管理层怎样，交给 duan-yongping、buffett、li-lu、munger、stock-evaluation 判断。
+- 估值只是一部分。生意好不好、看不看得懂、管理层怎样，交给 duan-yongping、buffett-lens (separate repo: https://github.com/hhwyt/buffett-lens; if not installed, skip the Buffett framework and say so)、li-lu、munger、stock-evaluation 判断。

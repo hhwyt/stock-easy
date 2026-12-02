@@ -9,7 +9,7 @@ description: 评估一家公司的入口 skill：用段永平、巴菲特、李�
 
 - `~/.claude/skills/stock-valuation/SKILL.md`（估值的数字部分）
 - `~/.claude/skills/duan-yongping/SKILL.md`
-- `~/.claude/skills/buffett/SKILL.md`
+- `~/.claude/skills/buffett-lens/SKILL.md` (separate repo: https://github.com/hhwyt/buffett-lens; if not installed, skip the Buffett framework and say so)
 - `~/.claude/skills/li-lu/SKILL.md`
 - `~/.claude/skills/munger/SKILL.md`
 
